@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 import React from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthModal } from './components/AuthModal';
 import { CartDrawer } from './components/CartDrawer';
 import { Footer } from './components/Footer';
@@ -70,6 +71,7 @@ export default function App() {
   return (
     <AppProvider>
       <AppRouter />
+      <Analytics />
     </AppProvider>
   );
 }
