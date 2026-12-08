@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Digital",
+  "description": "Global digital marketplace and web design agency offering custom websites, branding, UI/UX templates, and ready-made digital products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
